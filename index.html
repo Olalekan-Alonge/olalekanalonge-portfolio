@@ -307,6 +307,7 @@
     align-items:center;
     gap:10px;
   }
+  .header-identity{display:flex;align-items:center;gap:10px;}
   .header-profile{
     flex:none;
     width:48px;
@@ -499,8 +500,8 @@
     background:#191919;
     border-color:var(--lower-border);
   }
+  #projects .card,#certifications .cert{background:#1a1a1a;}
   #projects .card,#certifications .cert,#contact .connect{
-    background:#0e0e0e;
     border:1px solid var(--lower-border);
   }
   #projects .card{
@@ -509,6 +510,7 @@
       inset 0 8px 12px -12px rgba(50,148,255,.85);
   }
   #contact .connect{
+    background:#0e0e0e;
     border:2px solid #3294ff;
     box-shadow:0 0 12px rgba(50,148,255,.65);
   }
@@ -625,9 +627,14 @@
 
 <header>
   <div class="wrap nav">
+    <div class="header-identity">
+      <button class="header-profile" type="button" aria-label="Enlarge profile photo" onclick="openProfileLightbox()">
+        <img src="profile-photo.png" alt="">
+      </button>
     <a class="brand" href="#home">
       <span class="brand-name">Olalekan Alonge</span><span class="brand-divider">| Portfolio</span>
     </a>
+    </div>
     <nav aria-label="Main navigation">
       <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
       <ul id="menu">
@@ -643,9 +650,6 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button class="header-profile" type="button" aria-label="Enlarge profile photo" onclick="openProfileLightbox()">
-      <img src="profile-photo.png" alt="">
-    </button>
   </div>
 </header>
 
