@@ -771,7 +771,7 @@
 
   <div class="hero-slides">
     <!-- PAGE 1: Name and role -->
-    <div class="hero-slide hero-welcome">
+    <div class="hero-slide hero-welcome active">
       <div class="hero-content" style="text-align:center">
         <h1><span class="hero-greeting">Hi, I'm</span><br><span class="hero-name">Olalekan Alonge</span></h1>
         <p class="hero-sub">Cloud &amp; Infrastructure Engineer</p>
@@ -779,7 +779,7 @@
     </div>
 
     <!-- PAGE 2: Welcome -->
-    <div class="hero-slide active">
+    <div class="hero-slide">
       <div class="hero-content hero-with-profile">
         <div class="hero-intro">
           <h1><span class="hero-name">Olalekan Alonge</span></h1>
@@ -827,8 +827,8 @@
   </div>
 
   <div class="hero-dots" aria-label="Hero pages">
-    <button class="hero-dot" type="button" aria-label="Page 1"></button>
-    <button class="hero-dot active" type="button" aria-label="Page 2" aria-current="true"></button>
+    <button class="hero-dot active" type="button" aria-label="Page 1" aria-current="true"></button>
+    <button class="hero-dot" type="button" aria-label="Page 2"></button>
   </div>
 </section>
 
@@ -1055,7 +1055,7 @@
   if (!slides.length) return;
   slides[0].parentElement.classList.add('is-interactive');
 
-  let current = 1;
+  let current = 0;
 
   function showSlide(index) {
     current = (index + slides.length) % slides.length;
@@ -1080,11 +1080,13 @@
 
   dots.forEach((dot, i) => {
     dot.addEventListener('click', () => {
+      clearTimeout(autoAdvance);
       showSlide(i);
     });
   });
 
   showSlide(current);
+  const autoAdvance = setTimeout(() => showSlide(1), 3000);
 })();
 </script>
 
