@@ -325,7 +325,6 @@
   .profile-lightbox{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:30px;background:rgba(0,0,0,.82);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}.profile-lightbox.open{opacity:1;visibility:visible;pointer-events:auto}.profile-lightbox img{width:min(82vw,720px);height:min(82vw,720px);max-width:85vh;max-height:85vh;object-fit:cover;border-radius:50%;border:5px solid rgba(255,255,255,.95);box-shadow:0 20px 70px rgba(0,0,0,.55);transform:scale(.82);transition:transform .25s ease}.profile-lightbox.open img{transform:scale(1)}.profile-lightbox-close{position:absolute;top:22px;right:28px;width:44px;height:44px;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(0,0,0,.35);color:#fff;font-size:30px;line-height:1;cursor:pointer}.brand-photo{cursor:pointer}
   .project-evidence { margin: .65em 0; }
   .project-evidence img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #eef2f6; border: 1px solid #dbe2ec; border-radius: 6px; }
-  .project-evidence figcaption { margin-top: .35em; color: #475569; line-height: 1.4; }
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet">
 
@@ -866,8 +865,7 @@
           <span class="tag">Amazon Web Services + Terraform</span>
           <p>Deployed private EC2 instances across two Availability Zones behind an Application Load Balancer and tested CPU-triggered Auto Scaling.</p>
           <figure class="project-evidence">
-            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/aws-high-availability-infrastructure/HEAD/screenshots/2026-12-04/10-cpu-triggered-scale-out.jpg" alt="AWS Auto Scaling activity history for the CPU-triggered scale-out test" loading="lazy" decoding="async">
-            <figcaption>A high-CPU alarm triggered scale-out from two to three instances. The new instance passed load balancer health checks.</figcaption>
+            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/aws-high-availability-infrastructure/HEAD/architecture/retail-deployed-architecture.png" alt="Atelier Nord deployed AWS infrastructure architecture" loading="lazy" decoding="async">
           </figure>
           <a href="https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure" target="_blank" rel="noopener">View on GitHub →</a>
           <a href="https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure/blob/HEAD/architecture/retail-deployed-architecture.png" target="_blank" rel="noopener">View architecture →</a>
@@ -877,8 +875,7 @@
           <span class="tag">Microsoft Azure + ARM</span>
           <p>Deployed a Windows VM and Recovery Services vault, and documented daily backup policy selection. A successful backup and restore remain to be validated.</p>
           <figure class="project-evidence">
-            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/azure-vm-data-protection/HEAD/16-standard-vm-backup-policy-with-daily-schedule-and-retention.png" alt="Azure Backup screen showing the selected Standard daily backup policy" loading="lazy" decoding="async">
-            <figcaption>The portal shows the daily backup policy selected before protection was enabled. Recovery time has yet to be measured.</figcaption>
+            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/azure-vm-data-protection/HEAD/docs/azure-network-architecture.svg" alt="Larkspur Azure network and VM backup architecture" loading="lazy" decoding="async">
           </figure>
           <a href="https://github.com/Olalekan-Alonge/azure-vm-data-protection" target="_blank" rel="noopener">View on GitHub →</a>
           <a href="https://github.com/Olalekan-Alonge/azure-vm-data-protection/blob/HEAD/docs/azure-network-architecture.svg" target="_blank" rel="noopener">View architecture →</a>
