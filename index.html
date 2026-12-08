@@ -42,7 +42,8 @@
     body { zoom: 55%; min-height: 100vh; }
     #home { min-height: 540px; }
     #home .hero-slide { padding-block: 18px 30px; }
-    #projects h2, #certifications h2 { padding-block-start: .45rlh; }
+    section#projects h2, section#certifications h2 { padding-block-start: .45rlh; }
+    :is(#skills, #projects, #certifications, #contact, footer):not(#home) { max-width: 2000px; }
     #projects .project-page { padding-block: 8px; }
   }
 
