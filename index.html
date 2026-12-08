@@ -43,7 +43,7 @@
     #home { min-height: 540px; }
     #home .hero-slide { padding-block: 18px 30px; }
     section#projects h2, section#certifications h2 { padding-block-start: .45rlh; }
-    :is(#skills, #projects, #certifications, #contact, footer):not(#home) { max-width: 2000px; }
+
     #projects .project-page { padding-block: 8px; }
   }
 
@@ -694,6 +694,19 @@
   }
   header::before{top:-2px;}
   header::after{bottom:-2px;}
+
+  @media (min-width:901px) {
+    :is(header, #home, #skills, #projects, #certifications, #contact, footer) {
+      width: 86%;
+      max-width: 2000px;
+      margin-inline: auto;
+    }
+    #home :is(.hero-background, .hero-overlay), header::before, header::after {
+      width: 100%;
+      max-width: none;
+    }
+    #home :is(.hero-background, .hero-overlay) { max-height: none; }
+  }
 
 
   #projects .cards{
