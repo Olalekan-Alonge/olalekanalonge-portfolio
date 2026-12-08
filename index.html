@@ -750,7 +750,7 @@
       <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
       <ul id="menu">
         <li><a href="#home">Home</a></li>
-        <li><a href="https://github.com/Olalekan-Alonge?tab=repositories" target="_blank" rel="noopener">Projects</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="Olalekan_Alonge_Resume.docx" target="_blank" rel="noopener">Resume</a></li>
         <li><a href="#skills">Skills</a></li>
         <a href="https://www.credly.com/badges/3b6e8e65-339d-44bd-b65b-9cbee8b8c657"
@@ -787,7 +787,7 @@
           <h2 class="hero-tagline">Building Scalable Cloud Solutions From Day One</h2>
           <p class="hero-copy" style="margin-top:.75rem">I design, build, automate, and maintain compute, networking, storage, and security infrastructure across Azure and AWS to keep applications and data running reliably at scale. I have 5+ years of experience owning complete IT environments across multi-site operations.</p>
           <div class="btn-row">
-            <a class="btn btn-solid" href="https://github.com/Olalekan-Alonge?tab=repositories" target="_blank" rel="noopener">Explore Cloud Projects</a>
+            <a class="btn btn-solid" href="#projects">Explore Cloud Projects</a>
             <a class="btn btn-outline" href="Olalekan_Alonge_Resume.docx" target="_blank" rel="noopener">Download Resume (Word)</a>
           </div>
         </div>
@@ -816,7 +816,7 @@
             </div>
             <div class="hero-stat">
               <dt>Featured projects</dt>
-              <dd class="hero-stat-value">6</dd>
+              <dd class="hero-stat-value">4</dd>
               <dd>Explore the portfolio</dd>
               <button class="hero-stat-expand" type="button" aria-label="Enlarge Featured projects" aria-haspopup="dialog"></button>
             </div>
@@ -860,39 +860,32 @@
         <article class="card">
           <h3>Atelier Nord — Retail E-Commerce Infrastructure on AWS</h3>
           <span class="tag">Amazon Web Services + Terraform</span>
-          <p>Deployed a retail web environment across two Availability Zones using private EC2 instances, an Application Load Balancer, and Auto Scaling. Verified that the group replaced a terminated instance.</p>
+          <p>Deployed private EC2 instances across two Availability Zones behind an Application Load Balancer. Verified that Auto Scaling replaced a terminated instance.</p>
           <a href="https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href="https://github.com/Olalekan-Alonge/aws-high-availability-infrastructure/blob/HEAD/architecture/retail-deployed-architecture.png" target="_blank" rel="noopener">View architecture →</a>
         </article>
         <article class="card">
-          <h3>Larkspur Parcel Services - Azure VM Data Protection</h3>
-          <span class="tag">Microsoft Azure</span>
-          <p>Configured Azure VM backup and recovery using a Recovery Services vault, geo-redundant storage, and an immutable vault configuration.</p>
+          <h3>Larkspur Parcel Services — Azure VM Data Protection</h3>
+          <span class="tag">Microsoft Azure + ARM</span>
+          <p>Deployed a Windows VM and Recovery Services vault, and documented daily backup policy selection. A successful backup and restore remain to be validated.</p>
           <a href="https://github.com/Olalekan-Alonge/azure-vm-data-protection" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href="https://github.com/Olalekan-Alonge/azure-vm-data-protection/blob/HEAD/docs/azure-network-architecture.svg" target="_blank" rel="noopener">View architecture →</a>
         </article>
         <article class="card">
-          <h3>AWS Serverless Data Pipeline</h3>
-          <span class="tag">Amazon Web Services</span>
-          <p>Built a serverless ETL pipeline using AWS Lambda, S3, and CloudFormation. Automated data ingestion and reduced processing time by 40%.</p>
-          <a href="https://github.com/Olalekan-Alonge" target="_blank" rel="noopener">View on GitHub →</a>
+          <h3>Windows Server Failover Clustering</h3>
+          <span class="tag">Windows Server 2019 + Hyper-V + PowerShell</span>
+          <p>Built and validated a two-node cluster on Hyper-V. Verified both nodes were up after creating the cluster.</p>
+          <a href="https://github.com/Olalekan-Alonge/windows-server-failover-clustering" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href="https://github.com/Olalekan-Alonge/windows-server-failover-clustering/blob/HEAD/diagrams/architecture-overview.svg" target="_blank" rel="noopener">View architecture →</a>
         </article>
       </div>
       <div class="project-page">
         <article class="card">
-          <h3>Multi-Cloud Infrastructure Lab</h3>
-          <span class="tag">Azure + AWS</span>
-          <p>Designed a hybrid multi-cloud environment comparing compute, storage, and IAM across Azure and AWS. Capstone project.</p>
-          <a href="https://github.com/Olalekan-Alonge" target="_blank" rel="noopener">View on GitHub →</a>
-        </article>
-        <article class="card">
-          <h3>Azure 3-Tier Web App</h3>
-          <span class="tag">Microsoft Azure</span>
-          <p>Deployed a highly available web application using Azure VMs, Load Balancer, and Azure SQL. Configured RBAC and Azure Monitor for security and observability.</p>
-          <a href="https://github.com/Olalekan-Alonge" target="_blank" rel="noopener">View on GitHub →</a>
-        </article>
-        <article class="card">
           <h3>Microsoft 365 Tenant Administration</h3>
           <span class="tag">Microsoft 365 + PowerShell</span>
-          <p>Managed users and groups with PowerShell, configured OneDrive sharing and retention, and worked with audit logs and data loss prevention alerts.</p>
+          <p>Provisioned users and assigned licenses with PowerShell. Tested Exchange Online mail delivery and configured organization-only OneDrive sharing.</p>
+          <a href="https://github.com/Olalekan-Alonge/m365-enterprise-administration" target="_blank" rel="noopener">View on GitHub →</a>
+          <a href="https://github.com/Olalekan-Alonge/m365-enterprise-administration/blob/HEAD/diagrams/architecture-overview.svg" target="_blank" rel="noopener">View architecture →</a>
         </article>
       </div>
     </div>
