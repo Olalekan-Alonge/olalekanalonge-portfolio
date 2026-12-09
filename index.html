@@ -331,10 +331,10 @@
   .project-evidence { margin: .65em 0; }
   .project-evidence img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; object-position: top center; box-sizing: border-box; background: #fff; border: 1px solid #dbe2ec; border-radius: 6px; }
   .architecture-preview { display: block; width: 100%; border: 0; padding: 0; background: none; cursor: zoom-in; }
-  #atelier-architecture { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: #fff; }
-  #atelier-architecture img { display: block; width: 100%; height: 100%; object-fit: contain; }
-  #atelier-architecture form { position: absolute; top: 12px; right: 12px; }
-  #atelier-architecture button { padding: .55em .8em; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #111827; font: inherit; cursor: pointer; }
+  #architecture-viewer { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: #fff; }
+  #architecture-viewer img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  #architecture-viewer form { position: absolute; top: 12px; right: 12px; }
+  #architecture-viewer button { padding: .55em .8em; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #111827; font: inherit; cursor: pointer; }
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet">
 
@@ -888,7 +888,7 @@
           <span class="tag">Amazon Web Services + Terraform</span>
           <p>Deployed private EC2 instances across two Availability Zones behind an Application Load Balancer and tested CPU-triggered Auto Scaling.</p>
           <figure class="project-evidence">
-            <button class="architecture-preview" type="button" aria-label="Enlarge Atelier Nord architecture" aria-haspopup="dialog" onclick="document.getElementById('atelier-architecture').showModal()">
+            <button class="architecture-preview" type="button" aria-label="Enlarge Atelier Nord deployed AWS infrastructure architecture" aria-haspopup="dialog">
               <img src="https://raw.githubusercontent.com/Olalekan-Alonge/aws-high-availability-infrastructure/HEAD/architecture/retail-deployed-architecture.svg" alt="Atelier Nord deployed AWS infrastructure architecture" loading="lazy" decoding="async">
             </button>
           </figure>
@@ -899,7 +899,9 @@
           <span class="tag">Microsoft Azure + ARM</span>
           <p>Deployed a Windows VM and Recovery Services vault, and documented daily backup policy selection. A successful backup and restore remain to be validated.</p>
           <figure class="project-evidence">
-            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/azure-vm-data-protection/HEAD/docs/azure-network-architecture.svg" alt="Larkspur Azure network and VM backup architecture" loading="lazy" decoding="async">
+            <button class="architecture-preview" type="button" aria-label="Enlarge Larkspur Azure network and VM backup architecture" aria-haspopup="dialog">
+              <img src="https://raw.githubusercontent.com/Olalekan-Alonge/azure-vm-data-protection/HEAD/docs/azure-network-architecture.svg" alt="Larkspur Azure network and VM backup architecture" loading="lazy" decoding="async">
+            </button>
           </figure>
           <a href="https://github.com/Olalekan-Alonge/azure-vm-data-protection" target="_blank" rel="noopener">View on GitHub →</a>
         </article>
@@ -908,7 +910,9 @@
           <span class="tag">Windows Server 2019 + Hyper-V + PowerShell</span>
           <p>Built and validated a two-node cluster on Hyper-V. Verified both nodes were up after creating the cluster.</p>
           <figure class="project-evidence">
-            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/windows-server-failover-clustering/HEAD/diagrams/architecture-overview.svg" alt="Windows Server failover cluster architecture showing the Hyper-V host, domain controller, and two cluster nodes" loading="lazy" decoding="async">
+            <button class="architecture-preview" type="button" aria-label="Enlarge Windows Server failover cluster architecture showing the Hyper-V host, domain controller, and two cluster nodes" aria-haspopup="dialog">
+              <img src="https://raw.githubusercontent.com/Olalekan-Alonge/windows-server-failover-clustering/HEAD/diagrams/architecture-overview.svg" alt="Windows Server failover cluster architecture showing the Hyper-V host, domain controller, and two cluster nodes" loading="lazy" decoding="async">
+            </button>
           </figure>
           <a href="https://github.com/Olalekan-Alonge/windows-server-failover-clustering" target="_blank" rel="noopener">View on GitHub →</a>
         </article>
@@ -919,7 +923,9 @@
           <span class="tag">Microsoft 365 + PowerShell</span>
           <p>Provisioned users and assigned licenses with PowerShell. Tested Exchange Online mail delivery and configured organization-only OneDrive sharing.</p>
           <figure class="project-evidence">
-            <img src="https://raw.githubusercontent.com/Olalekan-Alonge/m365-enterprise-administration/HEAD/diagrams/architecture-overview.svg" alt="Microsoft 365 tenant architecture showing administration tools, tenant services, and the Windows endpoint" loading="lazy" decoding="async">
+            <button class="architecture-preview" type="button" aria-label="Enlarge Microsoft 365 tenant architecture showing administration tools, tenant services, and the Windows endpoint" aria-haspopup="dialog">
+              <img src="https://raw.githubusercontent.com/Olalekan-Alonge/m365-enterprise-administration/HEAD/diagrams/architecture-overview.svg" alt="Microsoft 365 tenant architecture showing administration tools, tenant services, and the Windows endpoint" loading="lazy" decoding="async">
+            </button>
           </figure>
           <a href="https://github.com/Olalekan-Alonge/m365-enterprise-administration" target="_blank" rel="noopener">View on GitHub →</a>
         </article>
@@ -1203,9 +1209,22 @@ document.querySelectorAll('.project-slider, .cert-slider').forEach(slider => {
     });
   }
 </script>
-<dialog id="atelier-architecture" aria-label="Atelier Nord AWS architecture">
-  <img src="https://raw.githubusercontent.com/Olalekan-Alonge/aws-high-availability-infrastructure/HEAD/architecture/retail-deployed-architecture.svg" alt="Atelier Nord deployed AWS infrastructure architecture" loading="lazy">
+<dialog id="architecture-viewer" aria-label="Architecture diagram">
+  <img alt="">
   <form method="dialog"><button autofocus aria-label="Close architecture viewer">Close ×</button></form>
 </dialog>
+<script>
+  const architectureViewer = document.getElementById('architecture-viewer');
+  const enlargedDiagram = architectureViewer.querySelector('img');
+  document.querySelectorAll('.architecture-preview').forEach(button => {
+    button.addEventListener('click', () => {
+      const diagram = button.querySelector('img');
+      enlargedDiagram.alt = diagram.alt;
+      enlargedDiagram.src = diagram.currentSrc || diagram.src;
+      architectureViewer.setAttribute('aria-label', diagram.alt);
+      architectureViewer.showModal();
+    });
+  });
+</script>
 </body>
 </html>
